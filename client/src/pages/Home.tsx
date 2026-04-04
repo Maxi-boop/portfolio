@@ -4,7 +4,8 @@ export default function Home() {
   return (
     <main className={styles.mainContainer}>
       <section className={styles.introduction}>
-        <h1 id={styles.mainHead}>
+        <div id={styles.mainHero}>
+          <h1 id={styles.mainHead}>
             <span>H</span>
             <span></span>
             <span>e</span>
@@ -16,8 +17,9 @@ export default function Home() {
             <span>o</span>
             <span></span>
             <span>!</span>
-        </h1>
-        <p>I am Max.</p>
+          </h1>
+        </div>
+
         <h2>I am...</h2>
         <ul>
           <li>A coder</li>
